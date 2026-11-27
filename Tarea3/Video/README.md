@@ -6,7 +6,7 @@
 
 ## Enlace de YouTube
 
-**Video:** PENDIENTE — pegar aquí el enlace de YouTube después de grabar.
+**Video:** https://youtu.be/SuJuYOnrJdw
 
 ## Contenido de la sustentación
 
