@@ -1,10 +1,4 @@
 -- TAREA 3 | RED SOCIAL ESTUDIANTIL PASCUALINA
--- Modelo fisico relacional en PostgreSQL 16.
--- Reconstruido a partir del nucleo de 12 tablas del modelo usado en Tarea 4.
--- Se excluyen expresamente la columna evento.metadatos_contexto JSONB,
--- su restriccion y su indice GIN, que corresponden a una ampliacion posterior.
--- Ejecutar una sola vez en una base de practica vacia.
-
 BEGIN;
 CREATE SCHEMA red_social_pascualina;
 SET LOCAL search_path TO red_social_pascualina, public;
